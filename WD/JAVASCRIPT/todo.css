@@ -1,0 +1,27 @@
+body
+{
+    background-color: aqua;
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 100vh;           
+    margin: 0;    
+}
+
+.todo
+{
+    border: 2px solid black;
+    height: 400px;
+    width:400px;
+    display: flex;
+    flex-direction: column;
+    background-color: yellow;
+    justify-content: center;
+    align-items: center;
+}
+
+.hdg
+{
+   text-align: center;
+}
+

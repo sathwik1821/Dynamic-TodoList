@@ -1,0 +1,93 @@
+/*universal selector*/
+*{
+    font-family:'Courier New', Courier, monospace;
+}
+
+
+/*elementt selector*/
+p{  
+    color: darkgreen;
+}
+
+
+h1{
+    color: red;
+}
+
+
+/*id selector*/
+#signup{
+    background-color:red;
+    color:rgb(37, 35, 35);
+}
+
+
+/*class selector*/
+.upvote{
+    background-color:green;
+}
+
+
+/*descendant  selector*/
+nav a{
+    color:indianred;
+}
+
+/*sibling combination selector*/
+p+h3{
+    text-decoration: wavy rgb(0, 51, 255) underline;
+}
+
+.upvote+button
+{
+    background-color: yellowgreen;
+}
+
+
+/*direct descendant selector*/
+div>input{
+    background-color: rgb(193, 175, 181);
+}
+
+
+/*sttribute selector*/
+input[type="password"]
+{
+    color:rgb(0, 0, 0);
+}
+
+/*pesudo class selector*/
+h3:hover{
+    text-decoration: none;
+}
+
+input[type="radio"]:checked+label{
+    text-transform: uppercase;
+    font-weight: 600;
+    color:blueviolet
+}
+
+button:active
+{
+    background-color: darkorchid;
+}
+
+p:active{
+    font-weight: 600;
+    color:rgb(14, 249, 14);
+}
+
+p:nth-of-type(2n):hover
+{
+    background-color: saddlebrown;
+}
+
+
+/*psuedo elemets*/
+h1::first-letter{
+    color:black;
+}
+
+h3::selection{
+    background-color:rgb(240, 209, 96);
+}

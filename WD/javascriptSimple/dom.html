@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #yt-button
+        {
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <p>YouTube Subscibe Button</p>
+    <button id="yt-button" onclick="function1()">Subscribe</button>
+    <br>
+    <br>
+    <br>
+    <p>Rock Paper Scissor</p>
+    <a href="/home/rgukt/WD/javascriptSimple/rockPaperScicor.html">link</a>
+    <br>
+    <br>
+    <br>
+    <p>Amazon Shipping Calculator</p>
+    <p>Orders under $40 = +$10 shipping.</p>
+    <p>Orders over $40 = FREE shipping.</p>
+    <input type="text" id="inputField" onkeydown="function3(event)" Cost of Product">
+    <button id="cal-button" onclick="function2()">Calculate</button>
+    <p id="resultPara"></p>
+    
+
+    <script>
+        function function1()
+        {
+            let obj1=document.querySelector("#yt-button");
+            if(obj1.innerText=="Subscribed")
+            {
+                obj1.innerText="Subscribe";
+            }
+            else
+            {
+                obj1.innerText="Subscribed";
+            }
+        }
+
+        function function2()
+        {
+            let obj2=document.querySelector("#inputField");
+            let cost=parseFloat(obj2.value);
+            let obj3=document.querySelector("#resultPara");
+            if(cost<40)
+            {
+                obj3.innerText=`your total cost is ${cost+10}`;   
+            }
+            else
+            {
+                obj3.innerText=`your total cost is ${cost}`;
+            }
+            document.body.appendChild(obj3);
+
+        }
+
+        function function3(event)
+        {
+            if(event.key=="Enter")
+            {
+                function2();
+            }
+        }
+    </script>
+
+</body>
+</html>

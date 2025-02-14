@@ -1,0 +1,31 @@
+div
+{
+    display: inline-block;
+    height: 200px;
+    width: 200px;
+    margin: 40px;
+    
+    
+}
+
+#female
+{
+    background-image: url("/home/rgukt/WD/CSS/femaleimg.webp");
+    background-size: cover;
+}
+
+
+#male
+{
+    background-image: url("/home/rgukt/WD/CSS/DALL·E 2024-12-10 15.06.30 - A professional-looking male avatar with a clean, sharp appearance. The person is dressed in a formal suit and tie, with a confident and friendly demea.webp");
+    background-size: cover;
+}
+
+div:hover
+{
+    box-shadow: 5px 5px 15px rgb(0, 0, 0);
+    transition: 2s;
+    transition-duration: 3s;
+    transform: scale(1.1);
+    
+}

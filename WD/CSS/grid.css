@@ -1,0 +1,50 @@
+#container
+{
+    height: 300px;
+    width:600px;
+    background-color: darkgreen;
+    display: grid;
+
+
+    /* grid-template-rows: 100px 100px 100px;
+    grid-template-columns: auto auto auto; */
+
+    /* alterative to auto */
+    grid-template-rows: repeat(3,1fr);
+    grid-template-columns: repeat(3,1fr);
+
+
+    /* grid gap */
+    row-gap: 10px;
+    column-gap: 10px;
+
+
+    /* to arange items */
+    justify-items: center;
+
+    align-items:start
+
+
+}
+
+.item
+{
+    height: 50px;
+    width: 50px;
+    
+    background-color: black;
+    color: azure;
+    text-align: center;
+    border:2px solid wheat;
+    
+}
+
+
+#one
+{
+    grid-column-start: 1;
+    grid-column-end: 4;
+
+    justify-self: left;
+    align-self:flex-end;
+}

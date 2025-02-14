@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <P>Cart Quantity</P>
+    <button onclick="fun(Quantity)">Show Quantity</button>
+
+    <button onclick="
+    if(Quantity>=10)
+    {
+        console.log('cannot update cart');
+    }
+    else
+    {
+         Quantity=Quantity+1;
+         fun(Quantity);
+    }"
+    > Add to Cart</button>
+
+
+    <button onclick="
+    if(Quantity>=10)
+    {
+        console.log('cannot update cart');
+    }
+   else
+   {
+         Quantity=Quantity+2;
+         fun(Quantity);
+   }"
+    >+2</button>
+
+
+    <button onclick="
+     if(Quantity>=10)
+    {
+        console.log('cannot update cart');
+    }
+   else
+   {
+         Quantity=Quantity+3;
+         fun(Quantity);
+   }
+    ">+3</button>
+
+
+    <button onclick="
+     if(Quantity<=0)
+    {
+        console.log('cannot update cart');
+    }
+   else
+   {
+         Quantity=Quantity-2;
+         fun(Quantity);
+   }">-2</button>
+
+
+    <button onclick="
+     if(Quantity<=0)
+    {
+        console.log('cannot update cart');
+    }
+   else
+   {
+         Quantity=Quantity-3;
+         fun(Quantity);
+   }">-3</button>
+
+
+    <button onclick="Quantity=0,fun(Quantity)">Reset Cart</button>
+
+    <script>
+        let Quantity=0;
+        function fun(Quantity)
+        {
+            console.log(`The quantity in Cart is ${Quantity}`);
+        }
+    </script>
+</body>
+</html>

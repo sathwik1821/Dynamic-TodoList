@@ -1,0 +1,17 @@
+h1
+{
+    color:rgb(0,255,0);
+    background-color:deepskyblue;
+}
+
+p
+{
+    color:#000000;
+    background-color: gainsboro;
+}
+
+button
+{
+    color:darkolivegreen;
+    background-color: darkviolet;
+}

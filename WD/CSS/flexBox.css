@@ -1,0 +1,27 @@
+#main
+{
+    height: 400px;
+    width: 1110px;
+    border: 2px solid black;
+    display: flex; 
+    flex-direction:column;
+    text-align:center;
+    flex-wrap:wrap;
+    align-items:flex-end;
+    /* align-content: center; */
+}
+
+div
+{
+    height: 30px;
+    width:200px;
+}
+
+
+#org
+{
+    align-self: flex-start;
+    flex-basis:100px;
+    flex-grow: 1;
+    
+}

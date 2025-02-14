@@ -1,0 +1,122 @@
+
+
+/* 
+aplha channel */
+#d1
+{
+    height: 100px;
+    width: 200px;
+    background-color:rgba(255,0, 0, 0.3)
+} 
+
+
+
+/* opacity */
+#d2
+{
+    height: 200px;
+    width: 200px;
+    background-color:rgba(255,0, 0);
+    opacity: 0.3;
+} 
+
+
+
+
+
+
+/* trasitions */
+#d3
+{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    margin: 0 auto;
+    margin-top: 10px ;
+    transition:margin-top ease-in 2s;
+}
+
+
+#d3:hover
+{
+    border-radius: 50%;
+    background-color: black;
+    transition-duration: 5s;
+    transition-delay: 5s;
+    transition: 4s;
+    margin-top: 400px;
+}
+
+
+/* transfrom rotate */
+#d1:hover
+{
+    transform:rotate(45deg);
+    transition-delay: 2s;
+    transition-duration: 2s;
+}
+
+/* tarnsfrom scale */
+#d2:hover
+{
+    transform:scale(0.5);
+    opacity: 1;
+}
+
+
+
+/* transform traslate */
+#d4
+{
+    height: 100px;
+    width: 100px;
+    background-color:green;
+}
+
+
+#d4:hover
+{
+    transform:translate(100px,100px)
+    
+}
+
+
+/* transform skew*/
+#d5
+{
+    height: 100px;
+    width: 100px;
+    background-color:blue
+}
+
+
+#d5:hover
+{
+    transform:skew(30deg);
+    
+}
+
+
+/* shadow */
+#d6
+{
+    background-color:black;
+    height: 100px;
+    width: 100px;
+    margin:0 auto;
+    box-shadow: 10px 10px 10px greenyellow;
+
+}
+
+
+/* bakcground image */
+#d7
+{
+    height:400px;
+    width:800px;
+    margin:0 auto;
+    margin-top: 30px;
+    /* background-color:darkgray; */
+    background-image:url("pic.jpg");
+    background-size:cover;
+}

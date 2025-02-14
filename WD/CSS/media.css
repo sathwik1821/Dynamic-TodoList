@@ -1,0 +1,14 @@
+div
+{
+    height: 300px;
+    width: 300px;
+    background-color: darkslateblue;
+}
+
+@media screen and (min-width:375px)
+{
+    div
+    {
+        background-color: darkgreen;
+    }
+}

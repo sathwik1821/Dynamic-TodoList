@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+        //object destructuring--->left side we should have keys
+        const person3 = { name: "Alice", age: 25 };
+        const { name, age } = person3;
+        console.log(name, age); 
+
+        //short hand method
+        const person4=
+        {
+            name:"satwhik",
+            greet()
+            {
+                console.log("hello from shorthand method")
+            }
+        }
+        person4.greet();
+
+
+        //short hand propersties
+        let name2="sanvith";
+        let age2=11;
+        const person5={name2,age2};//instead of name2:name2 and age2:age2
+        person5.age2=person5.age2+100;
+        person5['delivery-time']=3;
+        console.log(person5);
+
+        
+    </script>
+</body>
+</html>

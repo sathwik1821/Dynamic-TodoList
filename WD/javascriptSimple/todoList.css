@@ -1,0 +1,59 @@
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(182, 211, 14);
+    font-size: larger;
+}
+
+#todoListScreen, #input
+{
+    display: grid;
+    grid-template-columns: 250px 200px 100px;
+    row-gap: 10px;
+}
+
+#addTaskButton
+{
+    padding-left:20px;
+    padding-right: 20px;
+}
+
+#input
+{
+    font-size: large;
+}
+
+#task, #taskDate
+{
+    padding: 4px;
+}
+
+.btn
+{
+    cursor: pointer;
+}
+
+#inputContainer
+{
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 20px 20px 20px rgba(0, 0, 0, 0.15);
+    margin-left: 240px;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    padding-top: 30px;
+    margin-top: 30px;
+    width:600px;
+    background-color: rgb(116, 153, 190);
+   min-height: 100vh;
+}
+
+#head
+{
+    font-family: 'Times New Roman', Times, serif;
+    justify-content: center;
+    margin-left: 150px;
+    font-weight: 850;
+}
+
+
